@@ -19,10 +19,10 @@ Para quem só quer aprender:
 
 Depois de criar uma conta (ou entrar com o Google), a pessoa chega ao catálogo de ferramentas. Dá para buscar por nome, filtrar por categoria e por nível (Básico, Intermediário ou Avançado). Na página de cada ferramenta ficam:
 
-• A explicação do que ela faz e em que contexto é usada;
-• O vídeo, com um modo cinema para assistir em tela grande;
-• Uma dica do que vale saber antes, de acordo com o nível;
-• O link da documentação oficial;
+• A explicação do que ela faz e em que contexto é usada;\
+• O vídeo, com um modo cinema para assistir em tela grande;\
+• Uma dica do que vale saber antes, de acordo com o nível;\
+• O link da documentação oficial;\
 • Sugestões de outras ferramentas relacionadas.
 
 O catálogo hoje reúne ferramentas como Nmap, Wireshark, John the Ripper, Hashcat, Crunch, Sherlock e a suíte Aircrack-ng, organizadas em seis categorias: Reconhecimento, Senhas, Redes, Aplicações Web, Criptografia e Uso Ético.
