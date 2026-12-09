@@ -71,17 +71,17 @@ Como o tema é segurança, a gente não podia deixar isso de lado no próprio si
 # Organização das pastas
 
 securelab/\
-├── index.php			página inicial pública\
+├── index.php			&nbsp;&nbsp;&nbsp;página inicial pública\
 ├── login.php\
 ├── cadastro.php\
-├── painel/				área administrativa\
-├── area-usuario/		catálogo, página da ferramenta e conta\
-├── acoes/				login com Google e saída do sistema\
-├── configuracao/		conexão com o banco, sessão e Google\
-├── seguranca/			verificação de acesso\
-├── partes/				cabeçalhos, rodapé e acessibilidade\
-├── publico/			CSS, JavaScript, imagens e uploads\
-└── outros/				script do banco de dados
+├── painel/				&nbsp;&nbsp;&nbsp;área administrativa\
+├── area-usuario/		&nbsp;&nbsp;&nbsp;catálogo, página da ferramenta e conta\
+├── acoes/				&nbsp;&nbsp;&nbsp;login com Google e saída do sistema\
+├── configuracao/		&nbsp;&nbsp;&nbsp;conexão com o banco, sessão e Google\
+├── seguranca/			&nbsp;&nbsp;&nbsp;verificação de acesso\
+├── partes/				&nbsp;&nbsp;&nbsp;cabeçalhos, rodapé e acessibilidade\
+├── publico/			&nbsp;&nbsp;&nbsp;CSS, JavaScript, imagens e uploads\
+└── outros/				&nbsp;&nbsp;&nbsp;script do banco de dados
 
 # Como rodar na sua máquina
 
