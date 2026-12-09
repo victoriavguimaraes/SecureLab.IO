@@ -49,10 +49,10 @@ Tudo foi feito em equipamento e rede de teste, apenas para fins educacionais. Te
 
 # Como foi feito
 	
-Linguagem e servidor: PHP
-Banco de dados: MySQL
-Ambiente: XAMPP (roda em localhost)
-Interface: HTML, CSS e JavaScript próprios, sem framework
+Linguagem e servidor: PHP\
+Banco de dados: MySQL\
+Ambiente: XAMPP (roda em localhost)\
+Interface: HTML, CSS e JavaScript próprios, sem framework\
 Login social: Google Sign-In
 
 O banco tem quatro tabelas: usuarios, administradores, ferramentas e categorias.
@@ -71,17 +71,17 @@ Como o tema é segurança, a gente não podia deixar isso de lado no próprio si
 # Organização das pastas
 
 securelab/\
-├── index.php            página inicial pública\
+├── index.php			página inicial pública\
 ├── login.php\
 ├── cadastro.php\
-├── painel/              área administrativa\
-├── area-usuario/        catálogo, página da ferramenta e conta\
-├── acoes/               login com Google e saída do sistema\
-├── configuracao/        conexão com o banco, sessão e Google\
-├── seguranca/           verificação de acesso\
-├── partes/              cabeçalhos, rodapé e acessibilidade\
-├── publico/             CSS, JavaScript, imagens e uploads\
-└── outros/              script do banco de dados
+├── painel/				área administrativa\
+├── area-usuario/		catálogo, página da ferramenta e conta\
+├── acoes/				login com Google e saída do sistema\
+├── configuracao/		conexão com o banco, sessão e Google\
+├── seguranca/			verificação de acesso\
+├── partes/				cabeçalhos, rodapé e acessibilidade\
+├── publico/			CSS, JavaScript, imagens e uploads\
+└── outros/				script do banco de dados
 
 # Como rodar na sua máquina
 
@@ -109,6 +109,7 @@ O que já está claro:
 # Quem fez
 
 Desenvolvedores: Davi Nogueira e Victória Guimarães.
+
 Orientação: Prof. Me. Ronnie Marcos Rillo.
 
 FATEC Araçatuba, Análise e Desenvolvimento de Sistemas, 2026.
