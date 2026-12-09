@@ -35,8 +35,8 @@ O painel administrativo é onde a curadoria acontece: cadastrar, editar, ativar 
 
 # Detalhes
 
-• Um terminal fictício na página inicial que digita comandos sozinho.
-• Botão de alto contraste em todas as telas, que lembra a escolha da pessoa.
+• Um terminal fictício na página inicial que digita comandos sozinho.\
+• Botão de alto contraste em todas as telas, que lembra a escolha da pessoa.\
 • Rolagem suave escrita à mão (scroll-suave.js), porque o scroll-behavior do CSS não funciona em computadores com animações reduzidas no Windows.
 
 # A demonstração prática
@@ -50,10 +50,10 @@ Tudo foi feito em equipamento e rede de teste, apenas para fins educacionais. Te
 # Como foi feito
 	
 Linguagem e servidor: PHP
-Banco de dados:	MySQL
-Ambiente:	XAMPP (roda em localhost)
-Interface:	HTML, CSS e JavaScript próprios, sem framework
-Login social:	Google Sign-In
+Banco de dados: MySQL
+Ambiente: XAMPP (roda em localhost)
+Interface: HTML, CSS e JavaScript próprios, sem framework
+Login social: Google Sign-In
 
 O banco tem quatro tabelas: usuarios, administradores, ferramentas e categorias.
 
@@ -61,26 +61,26 @@ O banco tem quatro tabelas: usuarios, administradores, ferramentas e categorias.
 
 Como o tema é segurança, a gente não podia deixar isso de lado no próprio site:
 
-• Senhas guardadas com password_hash, nunca em texto puro.
-• Consultas ao banco com prepared statements (PDO).
-• Cookies de sessão com HttpOnly, SameSite e Secure quando há HTTPS.
-• Telas do painel e da área do usuário protegidas por verificação de acesso (pasta seguranca/).
-• Login com Google validado no servidor: o token é conferido junto ao Google, com verificação de emissor, público e e-mail confirmado, além de proteção CSRF.
+• Senhas guardadas com password_hash, nunca em texto puro.\
+• Consultas ao banco com prepared statements (PDO).\
+• Cookies de sessão com HttpOnly, SameSite e Secure quando há HTTPS.\
+• Telas do painel e da área do usuário protegidas por verificação de acesso (pasta seguranca/).\
+• Login com Google validado no servidor: o token é conferido junto ao Google, com verificação de emissor, público e e-mail confirmado, além de proteção CSRF.\
 • Upload de foto de perfil validando o tipo real do arquivo (não só a extensão), com limite de 2 MB. A pasta de uploads ainda tem um .htaccess que impede a execução de qualquer script.
 
 # Organização das pastas
 
-securelab/
-├── index.php            página inicial pública
-├── login.php
-├── cadastro.php
-├── painel/              área administrativa
-├── area-usuario/        catálogo, página da ferramenta e conta
-├── acoes/               login com Google e saída do sistema
-├── configuracao/        conexão com o banco, sessão e Google
-├── seguranca/           verificação de acesso
-├── partes/              cabeçalhos, rodapé e acessibilidade
-├── publico/             CSS, JavaScript, imagens e uploads
+securelab/\
+├── index.php            página inicial pública\
+├── login.php\
+├── cadastro.php\
+├── painel/              área administrativa\
+├── area-usuario/        catálogo, página da ferramenta e conta\
+├── acoes/               login com Google e saída do sistema\
+├── configuracao/        conexão com o banco, sessão e Google\
+├── seguranca/           verificação de acesso\
+├── partes/              cabeçalhos, rodapé e acessibilidade\
+├── publico/             CSS, JavaScript, imagens e uploads\
 └── outros/              script do banco de dados
 
 # Como rodar na sua máquina
@@ -102,8 +102,8 @@ Hoje o SecureLab.IO é um catálogo: o conteúdo vai da nossa curadoria para que
 
 O que já está claro:
 
-• Mais funcionalidades para os usuários. Hoje a pessoa consegue ver o catálogo e cuidar da própria conta. A ideia é que ela possa contribuir, discutir e compartilhar o que aprendeu, sempre dentro do propósito educativo do site.
-• Recuperação de senha de verdade. O "Esqueci minha senha" ainda mostra só a tela e o fluxo, sem enviar e-mail nem tocar no banco.
+• Mais funcionalidades para os usuários. Hoje a pessoa consegue ver o catálogo e cuidar da própria conta. A ideia é que ela possa contribuir, discutir e compartilhar o que aprendeu, sempre dentro do propósito educativo do site.\
+• Recuperação de senha de verdade. O "Esqueci minha senha" ainda mostra só a tela e o fluxo, sem enviar e-mail nem tocar no banco.\
 • Mais conteúdo. As categorias Aplicações Web, Criptografia e Uso Ético já existem, mas ainda estão esperando as primeiras ferramentas.
 
 # Quem fez
